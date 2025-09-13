@@ -1,0 +1,13 @@
+2025-08-09 19:10:12		6545ff85-470e-407a-96a4-6a2fc4ba0236	ConfilctError: Username is already taken.
+2025-08-09 19:46:00		c09f75d2-d2e2-472a-82f0-5dc237c5a89d	ConfilctError: Username is already taken.
+2025-08-15 12:09:32		8a09a01a-cb2e-457c-82af-7d142e5529ba	ConfilctError: Username is already taken.
+2025-08-15 12:10:02		a4b8150d-d1ac-4b58-bcaa-fdc4b0353846	UnauthorizedError: No token provided
+2025-08-15 12:14:03		2ee443d3-49dd-4aec-909a-f8287594d0d8	error: Something went wrong!
+2025-08-15 12:15:41		4ff801bc-d166-4c6c-80bc-896cdb351cf6	UnauthorizedError: Invalid token
+2025-08-15 12:15:49		90e8725b-f2dc-416c-afc1-868ec4b7615b	UnauthorizedError: Invalid token
+2025-08-15 12:16:43		d3112a7e-6da3-4a80-a09d-3389551a29cd	error: Something went wrong!
+2025-08-15 12:24:08		f816f67b-6220-41ce-8a15-6b37726dc638	UnauthorizedError: Invalid refresh token
+2025-08-15 16:01:48		3e15ae14-f7d3-4f16-8351-c4de31db175a	error: Something went wrong!
+2025-08-16 14:40:00		4ecb874e-57e8-4265-8ae8-07cae07328a5	PrismaClientValidationError
+2025-08-16 17:24:47		6960fce0-1249-48d9-896e-a3848a75b155	PrismaClientValidationError
+2025-08-16 17:25:05		6af5ea7e-06be-45f6-ac0a-ac2cd091ad39	PrismaClientValidationError
